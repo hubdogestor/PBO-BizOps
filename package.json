@@ -1,0 +1,39 @@
+{
+  "name": "pbo-bizops-wiki",
+  "version": "1.0.0",
+  "description": "Wiki PBO-BizOps usando AWS CDK",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "test": "jest",
+    "cdk": "cdk",
+    "synth": "cdk synth",
+    "deploy": "cdk deploy --all",
+    "diff": "cdk diff",
+    "bootstrap": "cdk bootstrap"
+  },
+  "keywords": [
+    "cdk",
+    "aws",
+    "wiki"
+  ],
+  "author": "leomds",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.19.24",
+    "aws-cdk": "^2.236.0",
+    "aws-cdk-lib": "^2.236.0",
+    "constructs": "^10.0.0",
+    "jest": "^30.0.0",
+    "ts-jest": "^29.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "~5.9.3"
+  },
+  "dependencies": {
+    "@amzn/pipelines": "*",
+    "@amzn/wiki-cdk-constructs": "*"
+  }
+}
